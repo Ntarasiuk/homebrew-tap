@@ -1,6 +1,6 @@
 cask "downbar" do
-  version "1.0.1"
-  sha256 "3ffcab136a16cac57c5e80eac27ab3ba81f23a48ca8355f3fcf7270e16633925"
+  version "1.0.2"
+  sha256 "e8fa8b25748bc61d6ba18e3d1469479afd173a1868ff10869c8216c91f1cacd4"
 
   url "https://downbar.app/dl/Downbar-#{version}.dmg"
   name "Downbar"
