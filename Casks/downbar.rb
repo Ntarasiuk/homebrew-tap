@@ -2,7 +2,7 @@ cask "downbar" do
   version "1.0.2"
   sha256 "e8fa8b25748bc61d6ba18e3d1469479afd173a1868ff10869c8216c91f1cacd4"
 
-  url "https://downbar.app/dl/Downbar-#{version}.dmg"
+  url "https://downbar.app/dl/Downbar-#{version}-1.dmg"
   name "Downbar"
   desc "Menu-bar monitor for 110+ public status pages"
   homepage "https://downbar.app/"
@@ -12,6 +12,7 @@ cask "downbar" do
   livecheck do
     url "https://downbar.app/dl/latest"
     strategy :header_match
+    regex(/Downbar-(\d+(?:\.\d+)+)(?:-\d+)?\.dmg/i)
   end
 
   depends_on macos: :sonoma
