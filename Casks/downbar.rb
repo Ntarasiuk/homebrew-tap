@@ -1,8 +1,8 @@
 cask "downbar" do
-  version "1.0.2"
-  sha256 "e8fa8b25748bc61d6ba18e3d1469479afd173a1868ff10869c8216c91f1cacd4"
+  version "1.1.0"
+  sha256 "6677f7e9196ca1bb4b666799af43cc9a54c331ee74578932fdb86ff40b7d135c"
 
-  url "https://downbar.app/dl/Downbar-#{version}-1.dmg"
+  url "https://downbar.app/dl/Downbar-#{version}.dmg"
   name "Downbar"
   desc "Menu-bar monitor for 110+ public status pages"
   homepage "https://downbar.app/"
