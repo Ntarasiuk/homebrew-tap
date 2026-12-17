@@ -20,14 +20,15 @@ cask "downbar" do
 
   app "Downbar.app"
 
+  # Downbar isn't notarized, so macOS won't open a quarantined copy. The download has been
+  # checked against the sha256 above.
+  preflight_steps do
+    run "/usr/bin/xattr", args:           ["-dr", "com.apple.quarantine", "{{staged_path}}/Downbar.app"],
+                          writable_paths: "Downbar.app"
+  end
+
   zap trash: [
     "~/Library/Containers/com.nathantarasiuk.downbar",
     "~/Library/Preferences/com.nathantarasiuk.downbar.plist",
   ]
-
-  caveats <<~EOS
-    Downbar is not yet notarized. If macOS reports the app is damaged,
-    reinstall without quarantine:
-      brew reinstall --cask --no-quarantine downbar
-  EOS
 end
