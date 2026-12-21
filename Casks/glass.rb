@@ -1,6 +1,6 @@
 cask "glass" do
-  version "0.24.2"
-  sha256 "5a147a929ee8bd7a852a0c79c2525d05602b042e0fcb1159198692a2d445669b"
+  version "0.24.3"
+  sha256 "014be542996c9e38d30021e0d03ed7cad93da74e45b10958c0ce586848a690dd"
 
   url "https://github.com/Ntarasiuk/glass/releases/download/v#{version}/glass-#{version}-darwin-universal.tar.gz"
   name "Glass"
