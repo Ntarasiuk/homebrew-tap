@@ -1,8 +1,11 @@
 cask "glass" do
-  version "0.24.3"
-  sha256 "014be542996c9e38d30021e0d03ed7cad93da74e45b10958c0ce586848a690dd"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/Ntarasiuk/glass/releases/download/v#{version}/glass-#{version}-darwin-universal.tar.gz"
+  version "0.25.0"
+  sha256 arm:   "1debe80f1fbdb33912fe64d09071cd649513264390a1dca45e23efb8fff51020",
+         intel: "ca4d43f0398f6d7c907cd0a7ef8c11c7432599672ef2460778dd72d9830f4c14"
+
+  url "https://github.com/Ntarasiuk/glass/releases/download/v#{version}/glass-#{version}-darwin-#{arch}.tar.gz"
   name "Glass"
   desc "Low-latency remote desktop, in any browser"
   homepage "https://glassdesk.dev/"
