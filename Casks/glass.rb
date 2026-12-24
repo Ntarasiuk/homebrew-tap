@@ -1,9 +1,9 @@
 cask "glass" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.25.1"
-  sha256 arm:   "310867866754253389767bcc7469964f467130a7d53eba3d593a0a0c19f76cc6",
-         intel: "b86c40fc07f93e7e4c4d4b9d584f025858b8a8cb01d4aff9cf305845be1227ad"
+  version "0.26.0"
+  sha256 arm:   "2562d2c374a42035d232ae54b91d1769619adb702dcc53f28902219447d159f8",
+         intel: "1107ab86d8649a5fc6dd7a5bc80573c99343ea1a8a701ab9f9d509efdae005dc"
 
   url "https://github.com/Ntarasiuk/glass/releases/download/v#{version}/glass-#{version}-darwin-#{arch}.tar.gz"
   name "Glass"
